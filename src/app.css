@@ -1,0 +1,13 @@
+:root {
+  --app-max-width: 920px;
+}
+
+.app-page {
+  max-width: var(--app-max-width);
+  margin: 0 auto;
+}
+
+.muted {
+  opacity: 0.75;
+}
+
